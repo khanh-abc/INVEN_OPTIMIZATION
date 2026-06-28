@@ -1,0 +1,6 @@
+# CLI has minimal dependencies beyond the core system
+# In a real implementation, might use:
+# click>=8.0.0
+# or
+# argparse is built-in
+pass
